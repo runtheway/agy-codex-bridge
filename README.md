@@ -5,7 +5,10 @@
   Pure-Node zero-Python core, App-Server v2 dual-engine orchestration (streaming / steer / graceful interrupt / fork / native review / interactive approvals), Dual-Worktree Arena, Shadow Guard, and Apple Liquid Glass live task board for Antigravity.
 </p>
 
-> 📖 **完整使用手册与排障指南**：请参阅 [docs/GUIDE.md](./docs/GUIDE.md) ｜ 📝 **版本变更记录**：请参阅 [CHANGELOG.md](./CHANGELOG.md)
+> 🚀 **新手保姆级图文教程（附 8 张高清操作截图）**：请参阅 [docs/QUICKSTART.md](./docs/QUICKSTART.md)  
+> 📖 **进阶技术文档与排障指南**：请参阅 [docs/GUIDE.md](./docs/GUIDE.md) ｜ 📝 **版本变更记录**：请参阅 [CHANGELOG.md](./CHANGELOG.md)
+
+![Codex Tasks 实时任务看板总览](./docs/images/01-board-overview.png)
 
 ---
 
