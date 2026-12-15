@@ -28,11 +28,11 @@
 ### 1.2 安装与更新
 - **从 GitHub 安装（推荐）**：
   ```bash
-  agy plugin install https://github.com/zhuyihe/agy-codex-bridge
+  agy plugin install https://github.com/runtheway/agy-codex-bridge
   ```
 - **从本地克隆仓库安装**：
   ```bash
-  git clone https://github.com/zhuyihe/agy-codex-bridge.git
+  git clone https://github.com/runtheway/agy-codex-bridge.git
   cd agy-codex-bridge
   node install.mjs
   ```

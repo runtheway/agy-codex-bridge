@@ -38734,7 +38734,7 @@ import os2 from "node:os";
 import path9 from "node:path";
 import { promisify as promisify4 } from "node:util";
 var execFileAsync4 = promisify4(execFile4);
-var DEFAULT_REPO = { owner: "zhuyihe", repo: "agy-codex-bridge" };
+var DEFAULT_REPO = { owner: "runtheway", repo: "agy-codex-bridge" };
 var DEFAULT_TTL_MS = 6 * 60 * 60 * 1e3;
 var FETCH_TIMEOUT_MS = 8e3;
 var DOWNLOAD_TIMEOUT_MS = 3e4;

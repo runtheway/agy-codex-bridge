@@ -7,8 +7,8 @@
   "author": "Yihe Zhu",
   "license": "MIT",
   "keywords": ["codex", "multi-agent", "code-review", "arena", "mcp-app"],
-  "homepage": "https://github.com/zhuyihe/agy-codex-bridge",
-  "repository": "https://github.com/zhuyihe/agy-codex-bridge",
+  "homepage": "https://github.com/runtheway/agy-codex-bridge",
+  "repository": "https://github.com/runtheway/agy-codex-bridge",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "打开 Codex Tasks 看板，查看当前项目的 Codex 会话并准备协同工作",

@@ -6,7 +6,7 @@ import { promisify } from "node:util";
 
 const execFileAsync = promisify(execFile);
 
-const DEFAULT_REPO = { owner: "zhuyihe", repo: "agy-codex-bridge" };
+const DEFAULT_REPO = { owner: "runtheway", repo: "agy-codex-bridge" };
 const DEFAULT_TTL_MS = 6 * 60 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 8000;
 const DOWNLOAD_TIMEOUT_MS = 30000;

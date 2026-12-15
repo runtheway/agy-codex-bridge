@@ -76,10 +76,10 @@ Antigravity v2.41+ (Gemini 主控 / 子代理 / MCP App)
 
 ```bash
 # 方式一：通过 Antigravity CLI 从 GitHub 一行安装（三端通用）
-agy plugin install https://github.com/zhuyihe/agy-codex-bridge
+agy plugin install https://github.com/runtheway/agy-codex-bridge
 
 # 方式二：克隆仓库后使用本地安装器（macOS/Linux 软链，Windows 原子复制）
-git clone https://github.com/zhuyihe/agy-codex-bridge.git
+git clone https://github.com/runtheway/agy-codex-bridge.git
 cd agy-codex-bridge
 node install.mjs
 

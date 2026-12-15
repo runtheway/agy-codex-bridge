@@ -87,7 +87,8 @@ try {
       fs.utimesSync(idleFile, yesterday, yesterday);
     }
   }
-  fs.utimesSync(file, new Date(now), new Date(now + 1000));
+  const activeMtime = Math.max(now, Date.now()) + 2000;
+  fs.utimesSync(file, new Date(activeMtime), new Date(activeMtime));
   const instrumentedFs = {
     ...fs,
     openSync(file, ...args) { const fd = fs.openSync(file, ...args); fds.set(fd, String(file)); return fd; },

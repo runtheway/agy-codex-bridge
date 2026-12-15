@@ -19,7 +19,7 @@ function writePluginFixture(dir, version, extraFiles = {}) {
   fs.writeFileSync(path.join(dir, "plugin.json"), JSON.stringify({
     name: "agy-codex-bridge",
     version,
-    repository: "https://github.com/zhuyihe/agy-codex-bridge",
+    repository: "https://github.com/runtheway/agy-codex-bridge",
   }, null, 2) + "\n");
   fs.writeFileSync(path.join(dir, "mcp_config.json"), '{"mcpServers":{}}\n');
   fs.writeFileSync(path.join(dir, "mcp-app", "dist", "server.mjs"), `// server ${version}\n`);
@@ -70,8 +70,8 @@ try {
   assert.equal(compareSemver("0.5.0-beta.1", "0.5.0"), -1);
   assert.equal(compareSemver("0.5.0-beta.2", "0.5.0-beta.10"), -1);
   assert.equal(compareSemver("0.10.0", "0.9.9"), 1);
-  assert.deepEqual(parseGitHubRepo("https://github.com/zhuyihe/agy-codex-bridge.git"), {
-    owner: "zhuyihe",
+  assert.deepEqual(parseGitHubRepo("https://github.com/runtheway/agy-codex-bridge.git"), {
+    owner: "runtheway",
     repo: "agy-codex-bridge",
   });
 
@@ -97,7 +97,7 @@ try {
     if (url.includes("/releases/latest")) {
       return new Response(JSON.stringify({
         tag_name: "v0.5.1",
-        html_url: "https://github.com/zhuyihe/agy-codex-bridge/releases/tag/v0.5.1",
+        html_url: "https://github.com/runtheway/agy-codex-bridge/releases/tag/v0.5.1",
         body: "Fix elapsed timer & disable scroll refraction.",
         published_at: "2026-12-07T08:00:00Z",
       }), { status: 200, headers: { "content-type": "application/json" } });
@@ -227,7 +227,7 @@ try {
       if (url.startsWith("https://github.com/")) {
         return new Response(null, {
           status: 302,
-          headers: { location: `https://codeload.github.com/zhuyihe/agy-codex-bridge/legacy.${ext}/v0.5.1` },
+          headers: { location: `https://codeload.github.com/runtheway/agy-codex-bridge/legacy.${ext}/v0.5.1` },
         });
       }
       if (url.startsWith("https://codeload.github.com/")) {
